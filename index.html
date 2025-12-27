@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Minimal Art Gallery</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 30px 0;
+      color: #333;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .art-item {
+      background-color: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      width: 250px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .art-item:hover {
+      transform: scale(1.05);
+    }
+
+    .art-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .caption {
+      padding: 10px;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    footer {
+      margin: 40px 0;
+      font-size: 0.8rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Minimal Art Gallery</h1>
+
+  <h2>About This Gallery</h2>
+<p>
+This Minimal Art Gallery is a curated collection of digital photographs that capture the quiet beauty of nature and abstract forms. Each piece is selected to evoke a sense of calm and reflection, allowing visitors to pause and appreciate simple aesthetics in a fast-paced digital world.
+</p>
+
+<p>
+From serene landscapes to vibrant abstract compositions, the gallery emphasizes clarity, balance, and minimalism. By focusing on a small number of high-quality images, the experience encourages viewers to observe details and connect emotionally with the artwork.
+</p>
+
+<p>
+The gallery is fully static and designed with simplicity in mind, demonstrating that even with minimal design and basic web technologies, a visually pleasing and immersive experience can be created. It serves as both a showcase for art and a demonstration of clean, effective web design.
+</p>
+
+  <div class="gallery">
+    <div class="art-item">
+      <img src="https://picsum.photos/id/1015/400/300" alt="Art 1">
+      <div class="caption">Sunset Over Mountains</div>
+    </div>
+    <div class="art-item">
+      <img src="https://picsum.photos/id/1025/400/300" alt="Art 2">
+      <div class="caption">Calm Lake Reflection</div>
+    </div>
+    <div class="art-item">
+      <img src="https://picsum.photos/id/1035/400/300" alt="Art 3">
+      <div class="caption">Forest Pathway</div>
+    </div>
+    <div class="art-item">
+      <img src="https://picsum.photos/id/1045/400/300" alt="Art 4">
+      <div class="caption">Abstract Colors</div>
+    </div>
+  </div>
+
+  <footer>© 2025 Minimal Art Gallery</footer>
+
+</body>
+</html>
